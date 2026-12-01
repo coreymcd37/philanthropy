@@ -28,6 +28,7 @@ I put a longer, sourced set of notes in [How to evaluate a nonprofit](guides/how
 - [BBB Wise Giving Alliance](https://give.org/) — Charity reviews, [tips for donors](https://give.org/tips-for-donors), and the [Standards for Charity Accountability](https://give.org/bbb-standards-for-charity-accountability).
 - [CharityWatch](https://www.charitywatch.org/) — Independent evaluations of nonprofit spending and accountability.
 - [Giving What We Can](https://www.givingwhatwecan.org/) — Guidance on effective giving and where donations can do the most good.
+- [Community Foundations National Standards](https://www.cfstandards.org/) — Accreditation standards for U.S. community foundations, plus a [locator for accredited foundations](https://www.cfstandards.org/about-us/community-foundation-locator). The Council on Foundations also has an [interactive map](https://web.cof.org/cfl-all/Map.aspx). See [Giving locally through community foundations](guides/giving-locally-through-community-foundations.md).
 
 ## How to contribute
 
