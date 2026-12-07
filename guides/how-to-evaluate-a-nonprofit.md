@@ -60,7 +60,7 @@ Independent reviews can help, but they are a starting point, not a substitute fo
 
 ## 5. Decide whether it is a good fit
 
-After the basic checks, the remaining question is personal: does this organization do work I care about, and is supporting it a thoughtful way to help? A highly rated organization in a cause I do not care about is not automatically the right gift, and a smaller local group can still be a careful, meaningful choice if the basics check out. For notes on finding and reviewing a community foundation, see [Giving locally through community foundations](giving-locally-through-community-foundations.md).
+After the basic checks, the remaining question is personal: does this organization do work I care about, and is supporting it a thoughtful way to help? A highly rated organization in a cause I do not care about is not automatically the right gift, and a smaller local group can still be a careful, meaningful choice if the basics check out. For notes on finding and reviewing a community foundation, see [Giving locally through community foundations](giving-locally-through-community-foundations.md). If you are considering giving time rather than money, see [Volunteering effectively](volunteering-effectively.md).
 
 ## Sources
 
