@@ -40,7 +40,7 @@ A short list of questions I find useful before sending a gift. They are meant to
 
 ## 10. Is a gift of money the most useful thing I can offer right now?
 
-**Why it matters:** Sometimes money is exactly what is needed. Sometimes an organization is asking for something more specific, or a local group may need time, goods, or a different kind of help. It is worth reading the ask closely rather than assuming.
+**Why it matters:** Sometimes money is exactly what is needed. Sometimes an organization is asking for something more specific, or a local group may need time, goods, or a different kind of help. It is worth reading the ask closely rather than assuming. If you are considering giving time, see [Volunteering effectively](volunteering-effectively.md).
 
 ## 11. If I give, can I do it directly and keep a record?
 
