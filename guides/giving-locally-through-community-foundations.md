@@ -24,7 +24,7 @@ Treat a community foundation with the same care you would give any nonprofit:
 - Confirm its tax-exempt status through the IRS [Tax Exempt Organization Search](https://www.irs.gov/charities-non-profits/search-for-tax-exempt-organizations) or the [IRS Charities and Nonprofits](https://www.irs.gov/charities-and-nonprofits) page.
 - Read how it describes its work, its grantmaking, and, if it offers donor-advised or other component funds, how those funds are used and advised.
 - Look at recent filings and independent profiles, such as a [GuideStar](https://www.guidestar.org/search) record, using the same questions in [How to evaluate a nonprofit](how-to-evaluate-a-nonprofit.md).
-- If you are considering a gift after a disaster or a high-pressure appeal, the notes on [spotting charity scams](spotting-charity-scams.md) and [questions to ask before you donate](questions-to-ask-before-you-donate.md) still apply.
+- If you are considering a gift after a disaster or a high-pressure appeal, the notes on [spotting charity scams](spotting-charity-scams.md), [questions to ask before you donate](questions-to-ask-before-you-donate.md), and [giving well after a disaster](giving-well-after-a-disaster.md) still apply.
 
 A community foundation can be a thoughtful way to support a place you care about. It is still worth confirming that this particular organization is sound, and that its work fits what you want to help.
 
