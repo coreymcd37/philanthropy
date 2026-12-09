@@ -25,6 +25,8 @@ A few checks are usually enough:
 3. **Look for an independent review.** [Charity Navigator](https://www.charitynavigator.org/), [GuideStar](https://www.guidestar.org/) (part of [Candid](https://candid.org/)), and [BBB Wise Giving Alliance charity reviews](https://give.org/charity-reviews) can add useful context. A missing review is not automatically a warning, especially for a small or new group, but a review that raises concerns is worth reading carefully.
 4. **Give through official channels.** If you decide to give, use the organization's official website or a known, reputable channel, and keep a receipt. For a longer list of questions, see [Questions to ask before you donate](questions-to-ask-before-you-donate.md).
 
+For disaster-specific notes, including money versus goods, checking whether a charity is on the ground, and long-term recovery, see [Giving well after a disaster](giving-well-after-a-disaster.md).
+
 ## If something feels wrong
 
 It is fine to wait. A legitimate organization can usually give you time to check.
