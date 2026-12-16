@@ -36,7 +36,7 @@ I put a longer, sourced set of notes in [How to evaluate a nonprofit](guides/how
 
 If you have a resource that would belong here, please see [CONTRIBUTING.md](CONTRIBUTING.md). The easiest way is to open an issue with the resource template, or send a pull request.
 
-The links in these notes are checked automatically once a week, and whenever the notes change, by [`scripts/check_links.py`](scripts/check_links.py). If you notice a link that no longer works, please open an issue.
+To check the links in these notes, run `python3 scripts/check_links.py` from the repository root. It lists each link and reports any that are broken or missing. If you notice a link that no longer works, please open an issue.
 
 ## License
 
