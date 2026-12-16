@@ -36,6 +36,8 @@ I put a longer, sourced set of notes in [How to evaluate a nonprofit](guides/how
 
 If you have a resource that would belong here, please see [CONTRIBUTING.md](CONTRIBUTING.md). The easiest way is to open an issue with the resource template, or send a pull request.
 
+The links in these notes are checked automatically once a week, and whenever the notes change, by [`scripts/check_links.py`](scripts/check_links.py). If you notice a link that no longer works, please open an issue.
+
 ## License
 
 These notes are shared under a [Creative Commons Attribution 4.0 International License](LICENSE). The official license is also at [creativecommons.org/licenses/by/4.0/](https://creativecommons.org/licenses/by/4.0/).
