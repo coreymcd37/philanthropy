@@ -44,7 +44,7 @@ A short list of questions I find useful before sending a gift. They are meant to
 
 ## 11. If I give, can I do it directly and keep a record?
 
-**Why it matters:** Giving through the organization's official website or a known, reputable channel reduces the chance of a gift going astray. A receipt also helps if the gift is tax-deductible; the IRS has guidance on this in [Publication 526, Charitable Contributions](https://www.irs.gov/publications/p526).
+**Why it matters:** Giving through the organization's official website or a known, reputable channel reduces the chance of a gift going astray. A receipt also helps if the gift is tax-deductible; the IRS has guidance on this in [Publication 526, Charitable Contributions](https://www.irs.gov/publications/p526). For a short summary of the records to keep, see [Keeping records for tax-deductible giving](keeping-records-for-tax-deductible-giving.md).
 
 ## 12. Will I be comfortable checking back later?
 
