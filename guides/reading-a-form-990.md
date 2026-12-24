@@ -34,7 +34,7 @@ A single year can be misleading. If several years of filings are available, look
 
 - The Form 990 is a starting point, not a complete audit of the organization's work or impact.
 - Smaller organizations that file Form 990-N will have much less public detail. In those cases, the organization's own materials and a direct conversation matter more.
-- If you plan to deduct a gift, the IRS explains the donor rules separately in [Publication 526, Charitable Contributions](https://www.irs.gov/publications/p526). The organization's filing and your own tax records are related, but they are not the same thing.
+- If you plan to deduct a gift, the IRS explains the donor rules separately in [Publication 526, Charitable Contributions](https://www.irs.gov/publications/p526). The organization's filing and your own tax records are related, but they are not the same thing. See also [Keeping records for tax-deductible giving](keeping-records-for-tax-deductible-giving.md).
 
 ## Sources
 

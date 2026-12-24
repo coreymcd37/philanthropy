@@ -61,7 +61,7 @@ Agree on the role and schedule before the first day, and keep that agreement. Sh
 
 ## A note on taxes
 
-You generally cannot deduct the value of your time or services, or wages you give up in order to volunteer. Some unreimbursed out-of-pocket costs that are directly connected with volunteering for a qualified organization may be deductible if you itemize deductions. The IRS explains this in [Publication 526, Charitable Contributions](https://www.irs.gov/publications/p526). This is not tax advice; check the publication or a tax professional for your situation.
+You generally cannot deduct the value of your time or services, or wages you give up in order to volunteer. Some unreimbursed out-of-pocket costs that are directly connected with volunteering for a qualified organization may be deductible if you itemize deductions. The IRS explains this in [Publication 526, Charitable Contributions](https://www.irs.gov/publications/p526). This is not tax advice; check the publication or a tax professional for your situation. For the records donors are asked to keep, see [Keeping records for tax-deductible giving](keeping-records-for-tax-deductible-giving.md).
 
 ## Sources
 
