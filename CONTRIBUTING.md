@@ -47,10 +47,6 @@ python3 scripts/check_links.py
 
 It needs only Python 3 and lists each link as ok, a warning, or broken. Please fix any broken links before opening a pull request. A warning usually means a site refused an automated request, so open that link in a browser to confirm it still works, and mention it in the pull request.
 
-## The website
-
-The notes are also published as a website at [coreymcd37.github.io/philanthropy](https://coreymcd37.github.io/philanthropy/). The pages in `docs/` are generated from the Markdown files, so please edit the Markdown rather than the HTML. If you would like to refresh the site yourself, run `python3 scripts/build_site.py` and include the updated `docs/` files in your pull request. If you don't, that is fine; the site can be rebuilt when your change is merged.
-
 ## A few requests
 
 - Please suggest resources that help people give thoughtfully or understand nonprofits better.
