@@ -7,6 +7,7 @@ The notes in the [guides](../README.md#contents) explain how to use many of thes
 ## Contents
 
 - [Charity evaluators and public filings](#charity-evaluators-and-public-filings)
+- [Charity registries outside the United States](#charity-registries-outside-the-united-states)
 - [Disaster relief and crisis response](#disaster-relief-and-crisis-response)
 - [Hunger and basic needs](#hunger-and-basic-needs)
 - [Health and medical aid](#health-and-medical-aid)
@@ -35,6 +36,16 @@ Start here when you want to confirm that an organization is real and see how it 
 - [BoardSource](https://boardsource.org/) — Research and guidance on nonprofit boards and governance.
 - [National Philanthropic Trust](https://www.nptrust.org/) — Information on donor-advised funds and an annual report on donor-advised fund giving.
 - [Stanford Social Innovation Review](https://ssir.org/) — Articles on philanthropy, nonprofits, and social change.
+
+## Charity registries outside the United States
+
+Official registers for checking charities in other countries. Like the U.S. sources above, these show registration or reported information rather than recommendations.
+
+- [Charity Commission for England and Wales](https://www.gov.uk/find-charity-information) — Official starting point for checking registered charities in England and Wales, including purposes and financial information; not every charity is required to be listed.
+- [Scottish Charity Register (OSCR)](https://www.oscr.org.uk/about-charities/search-the-register/) — The Scottish regulator's register, searchable by name, charity number and charitable purpose.
+- [Australian Charities and Not-for-profits Commission (ACNC) Charity Register](https://www.acnc.gov.au/charity) — The Australian regulator's register of registered charities, including published purposes, reporting and financial information.
+- [New Zealand Charities Register](https://register.charities.govt.nz/CharitiesRegister/Search) — Official search for registered charities, with activity and annual reporting information.
+- [Canada Revenue Agency, List of charities guidance](https://www.canada.ca/en/revenue-agency/services/charities-giving/charities/information-about-a-charity.html) — Official entry point to the List of charities, which includes registration status and recent public charity information returns.
 
 ## Disaster relief and crisis response
 
