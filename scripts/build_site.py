@@ -16,7 +16,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 DOCS = ROOT / "docs"
-REPO_URL = "https://github.com/coreymcd37/philanthropy"
+REPO_URL = "https://github.com/coreymcdaniel/philanthropy"
 SITE_NAME = "Philanthropy"
 
 LINK_RE = re.compile(r"\[([^\]]+)\]\(\s*<?([^)\s>]+)>?\s*\)")

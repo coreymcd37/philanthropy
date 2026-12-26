@@ -4,12 +4,12 @@ Thanks for taking an interest in this collection. The goal is to keep it useful,
 
 ## Pick a starting point
 
-- Browse the [open issues](https://github.com/coreymcd37/philanthropy/issues), especially those labeled [good first issue](https://github.com/coreymcd37/philanthropy/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22).
+- Browse the [open issues](https://github.com/coreymcdaniel/philanthropy/issues), especially those labeled [good first issue](https://github.com/coreymcdaniel/philanthropy/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22).
 - If you want to work on an issue, leave a short comment saying so, so two people don't do the same thing.
 
 ## Suggest a resource
 
-The easiest way is to [open an issue](https://github.com/coreymcd37/philanthropy/issues/new?template=suggest-a-resource.md) with the "Suggest a resource" template. A short note with the resource name, the URL, and why it belongs here is plenty.
+The easiest way is to [open an issue](https://github.com/coreymcdaniel/philanthropy/issues/new?template=suggest-a-resource.md) with the "Suggest a resource" template. A short note with the resource name, the URL, and why it belongs here is plenty.
 
 If you would rather add it yourself, open a pull request:
 
@@ -49,7 +49,7 @@ It needs only Python 3 and lists each link as ok, a warning, or broken. Please f
 
 ## The website
 
-The notes are also published as a website at [coreymcd37.github.io/philanthropy](https://coreymcd37.github.io/philanthropy/). The pages in `docs/` are generated from the Markdown files, so please edit the Markdown rather than the HTML. If you would like to refresh the site yourself, run `python3 scripts/build_site.py` and include the updated `docs/` files in your pull request. If you don't, that is fine; the site can be rebuilt when your change is merged.
+The notes are also published as a website at [coreymcdaniel.github.io/philanthropy](https://coreymcdaniel.github.io/philanthropy/). The pages in `docs/` are generated from the Markdown files, so please edit the Markdown rather than the HTML. If you would like to refresh the site yourself, run `python3 scripts/build_site.py` and include the updated `docs/` files in your pull request. If you don't, that is fine; the site can be rebuilt when your change is merged.
 
 ## A few requests
 

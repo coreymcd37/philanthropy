@@ -196,4 +196,4 @@ Software and communities that nonprofits and humanitarian groups use to manage r
 - [TechSoup](https://www.techsoup.org/) — Donated and discounted technology for nonprofits.
 - [NTEN](https://www.nten.org/) — A community and training resource for nonprofit technology professionals.
 - [LibreOffice](https://www.libreoffice.org/) — A free, open-source office suite that can help small organizations keep software costs down.
-- [Donation Receipt Generator](https://coreymcd37.github.io/donation-receipt-generator/) — Free, browser-based 501(c)(3) donation receipt and year-end giving summary generator for small nonprofits, churches, youth groups, and booster clubs.
+- [Donation Receipt Generator](https://coreymcdaniel.github.io/donation-receipt-generator/) — Free, browser-based 501(c)(3) donation receipt and year-end giving summary generator for small nonprofits, churches, youth groups, and booster clubs.
