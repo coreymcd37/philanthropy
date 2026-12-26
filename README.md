@@ -35,6 +35,8 @@ I put a longer, sourced set of notes in [How to evaluate a nonprofit](guides/how
 - [Giving What We Can](https://www.givingwhatwecan.org/) — Guidance on effective giving and where donations can do the most good.
 - [Community Foundations National Standards](https://www.cfstandards.org/) — Accreditation standards for U.S. community foundations, plus a [locator for accredited foundations](https://www.cfstandards.org/about-us/community-foundation-locator). The Council on Foundations also has an [interactive map](https://web.cof.org/cfl-all/Map.aspx). See [Giving locally through community foundations](guides/giving-locally-through-community-foundations.md).
 
+- [Donation Receipt Generator](https://coreymcd37.github.io/donation-receipt-generator/) — Free, browser-based 501(c)(3) donation receipt and year-end giving summary generator for small nonprofits, churches, youth groups, and booster clubs.
+
 ## Website
 
 These notes are also published as a website at [coreymcd37.github.io/philanthropy](https://coreymcd37.github.io/philanthropy/). The pages in `docs/` are generated from the Markdown files by `python3 scripts/build_site.py`, so edits should be made in the Markdown.

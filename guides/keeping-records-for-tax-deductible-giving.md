@@ -69,3 +69,4 @@ Contributions must actually be paid in cash or other property before the close o
 - [IRS Publication 561, Determining the Value of Donated Property](https://www.irs.gov/forms-pubs/about-publication-561)
 - [IRS, Form 8283, Noncash Charitable Contributions](https://www.irs.gov/forms-pubs/about-form-8283)
 - [IRS, Search for tax exempt organizations](https://www.irs.gov/charities-non-profits/search-for-tax-exempt-organizations)
+- [Donation Receipt Generator](https://coreymcd37.github.io/donation-receipt-generator/) — free browser-based tool for small nonprofits to create IRS-ready donation receipts and year-end giving summaries
