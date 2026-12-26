@@ -14,6 +14,7 @@ This repo is a personal place to keep questions worth asking, links I trust for 
 - [Volunteering effectively](guides/volunteering-effectively.md)
 - [Giving well after a disaster](guides/giving-well-after-a-disaster.md)
 - [Keeping records for tax-deductible giving (U.S.)](guides/keeping-records-for-tax-deductible-giving.md)
+- [Resource directory, sorted by cause](directory/README.md)
 - [Resources](#resources)
 - [How to contribute](#how-to-contribute)
 - [License](#license)
@@ -32,6 +33,10 @@ I put a longer, sourced set of notes in [How to evaluate a nonprofit](guides/how
 - [CharityWatch](https://www.charitywatch.org/) — Independent evaluations of nonprofit spending and accountability.
 - [Giving What We Can](https://www.givingwhatwecan.org/) — Guidance on effective giving and where donations can do the most good.
 - [Community Foundations National Standards](https://www.cfstandards.org/) — Accreditation standards for U.S. community foundations, plus a [locator for accredited foundations](https://www.cfstandards.org/about-us/community-foundation-locator). The Council on Foundations also has an [interactive map](https://web.cof.org/cfl-all/Map.aspx). See [Giving locally through community foundations](guides/giving-locally-through-community-foundations.md).
+
+## Resource directory
+
+The [resource directory](directory/README.md) sorts public resources by cause: charity evaluators and public filings, disaster relief, hunger and basic needs, health, education and youth, housing and community development, environmental conservation, volunteering and pro bono skills, and open-source and nonprofit technology tools.
 
 ## How to contribute
 
